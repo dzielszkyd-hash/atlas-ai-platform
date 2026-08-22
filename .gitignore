@@ -1,0 +1,32 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*credentials*
+*secrets*
+
+# Potential operational or personal data
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.json
+*.xml
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.zip
+*.7z
+
+# Local and editor files
+.vscode/
+.idea/
+__pycache__/
+*.log
+.DS_Store
+Thumbs.db
